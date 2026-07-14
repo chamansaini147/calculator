@@ -1,0 +1,47 @@
+#main{
+     place-items: center;
+     background-color: rgb(23, 119, 126);
+     height: 500px;
+     width: 400px;
+     margin-left: 500px;
+     margin-top: 130px;
+     box-shadow: 5px 5px 5px 5px black;
+
+}
+button{
+    height: 50px;
+    width: 80px;
+    text-align: center;
+    text-decoration: solid;
+    margin: 5px;
+    border-radius: 80%;
+    font-size: 30px;
+    background-color: rgb(190, 211, 214);
+
+}
+input{
+    height: 50PX;
+    width: 350PX;
+    margin-top: 20PX;
+    margin-bottom: 50PX;
+    border-radius: 30PX;
+    text-align: right;
+    font-size: 30px;
+}
+body{
+    background-color: rgb(14, 66, 75);
+
+}
+header{
+    text-align: center;
+    height: 4px;
+    color: rgb(145, 165, 182);
+}
+h1{
+    font-size: 60px;
+    margin: 0px;
+}
+h2{
+    font-size: 20px;
+    color: rgb(130, 142, 148);
+}
